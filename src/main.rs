@@ -69,7 +69,7 @@ async fn compile(
     let directory = tempdir()?;
     let mut command = Command::new("node");
     command
-        .arg(repo.join("node_modules/@angular/cli/bin/ng.js"))
+        .arg("./node_modules/@angular/cli/bin/ng.js")
         .args(["build", &target.project]);
     if let Some(configuration) = &target.configuration {
         command.args(["--configuration", configuration]);
